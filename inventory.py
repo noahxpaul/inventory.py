@@ -1,4 +1,4 @@
-# a product inventory system for a small store. It will display the full inventory in a formatted table. It will calculate the total value of the inventory. It will let the user look up a product and see its details (using .get()). It will let the user update the quantity of a product, and also use a set to track which products are in low stock.
+# a product inventory system for a small store.
 inventory = {
     "Apples": {"price": 1.25, "quantity": 50},
     "Bananas": {"price": 0.75, "quantity": 30},
